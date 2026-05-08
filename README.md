@@ -10,7 +10,13 @@ This repository uses Playwright Test for end-to-end UI automation.
 npm install
 ```
 
-2. If you need environment variables, create a `.env` file in the project root.
+2. Install Playwright browser binaries:
+
+```bash
+npx playwright install
+```
+
+3. If you need environment variables, create a `.env` file in the project root.
    Example:
 
 ```env
